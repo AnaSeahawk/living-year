@@ -62,7 +62,17 @@ Made by Ana, 2026-11-19 to 2026-11-21. Where this section differs from the older
 - **Theatre, trimmed (2026-11-27, later).** The running order keeps the theatre language: **Overture** (welcome; "Prelude" stays only on the programme cover), Acts I–III each followed by an **Interval**, then **Curtain**. Theatre words are kept where they name something real (programme, interval, held with a contribution, the open seat) and not stacked further. A musical alternative (movements, open time, coda) was considered and not chosen.
 - **The hour (2026-11-27, later):** **14:30–16:30 CST** (12:30 Pacific, 15:30 Eastern, 21:30 Spain; 20:30 UT), chosen by Ana from the day's planetary angle crossings. The Sun enters Capricorn twenty minutes in; the cluster of crossings that afternoon falls inside the two hours. Working running order (2026-11-28, provisional until the slides are timed): Overture 14:30, three acts of about 12 minutes each followed by an interval of 20–22 minutes, Curtain 16:20–16:30; with acts this long the winter gate at 14:50 falls inside Act I, the one alignment to protect. The programme carries a page, **The sky during the Circle**, explaining in plain words the four directions (rising, at its highest, setting, at its lowest; Ascendant, Midheaven, Descendant, IC) and listing each crossing with its time, as seen from the centre of the Circle; the programme names no place.
 
-Still open: prices and seats for each Circle; whether Kit sends the guide by itself once it is finished.
+**2026-12-05 to 2026-12-07, from Ana (recorded 2026-12-09, checked against the live site):**
+- **The Pulse of Life seats.** US$10 a speaking seat and US$5 a listening seat, each held with a contribution. Six speaking seats: Ana and Li hold two, four are booked, and the open seat stays open. Speaking seats are on the main Cal.com account and listening seats on the second, both with PayPal, sharing one Meet room.
+- **The Conversations page.** Conversations one to one lead the page and the Circles follow, with drawings of the Open Circle and the Witnessed Circle. This replaces "Circles lead the page" (24 Nov).
+- **The menu label.** Every page reads *Conversations & Circles*. The 24 November rename to *Circles & Conversations* is not live. Which order to keep is still Ana's choice.
+- **One free Circle on the site.** The Mother Spirit Open Circle (Sunday 13 December, free, in the spirit of dāna) is listed on the Conversations page and booked on the main Cal.com account. This eases the 24 November line that the site names no free Circle.
+- **Booking words.** The Circle page's booking block is headed *Take a seat*. People hold seats, not places. Hosts are named in the third person in letters and on cards.
+- **The first letter** went out on 7 December as "Three Circles before the winter gate": the Women's Shivambu Circle (11 Dec), the Mother Spirit Open Circle (13 Dec) and The Pulse of Life (21 Dec). The jar story waits for a later letter.
+- **The guide.** It lives first as a page on the site. Its A5 edition is that page printed (web first, never PDF first).
+- **The big opening** stays the Sun's entry into Aries, 20 March 2027, as above. Home says the same.
+
+Still open: prices and seats for each Circle after The Pulse of Life; whether Kit sends the finished guide by itself; the menu's order.
 
 Made by Ana, 2026-11-14.
 
