@@ -65,14 +65,14 @@ Made by Ana, 2026-11-19 to 2026-11-21. Where this section differs from the older
 **2026-12-05 to 2026-12-07, from Ana (recorded 2026-12-09, checked against the live site):**
 - **The Pulse of Life seats.** US$10 a speaking seat and US$5 a listening seat, each held with a contribution. Six speaking seats: Ana and Li hold two, four are booked, and the open seat stays open. Speaking seats are on the main Cal.com account and listening seats on the second, both with PayPal, sharing one Meet room.
 - **The Conversations page.** Conversations one to one lead the page and the Circles follow, with drawings of the Open Circle and the Witnessed Circle. This replaces "Circles lead the page" (24 Nov).
-- **The menu label.** Every page reads *Conversations & Circles*. The 24 November rename to *Circles & Conversations* is not live. Which order to keep is still Ana's choice.
+- **The menu label (settled 2026-12-09, from Ana).** The site keeps *Conversations & Circles*: it is the order a reader meets on the page, and the most logical. This replaces the 24 November rename to *Circles & Conversations*.
 - **One free Circle on the site.** The Mother Spirit Open Circle (Sunday 13 December, free, in the spirit of dāna) is listed on the Conversations page and booked on the main Cal.com account. This eases the 24 November line that the site names no free Circle.
 - **Booking words.** The Circle page's booking block is headed *Take a seat*. People hold seats, not places. Hosts are named in the third person in letters and on cards.
 - **The first letter** went out on 7 December as "Three Circles before the winter gate": the Women's Shivambu Circle (11 Dec), the Mother Spirit Open Circle (13 Dec) and The Pulse of Life (21 Dec). The jar story waits for a later letter.
 - **The guide.** It lives first as a page on the site. Its A5 edition is that page printed (web first, never PDF first).
 - **The big opening** stays the Sun's entry into Aries, 20 March 2027, as above. Home says the same.
 
-Still open: prices and seats for each Circle after The Pulse of Life; whether Kit sends the finished guide by itself; the menu's order.
+Still open: prices and seats for each Circle after The Pulse of Life; whether Kit sends the finished guide by itself.
 
 Made by Ana, 2026-11-14.
 
