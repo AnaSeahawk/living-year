@@ -54,6 +54,14 @@ as a test to her own address first.
 >
 > [Details →] (https://anaseahawk.com/The-Living-Year/from-plant-to-body/)
 >
+> **Beside the series · Mother Spirit Community Call**
+> A Sharing Circle for anyone in the Mother Spirit community, new or
+> long-standing, offered in the spirit of dāna.
+> Sunday 10 January · 17:00 UT (11:00 CST)
+> Saturday 13 February · 17:00 UT (11:00 CST)
+>
+> [Details →] (https://mother-spirit.com/gatherings/community-call/)
+>
 > The first page opens on 30 December. Bring a notebook.
 >
 > Until then,
@@ -68,6 +76,10 @@ as a test to her own address first.
   is there, beside its sky and its verse.
 - Days of the week checked against the series page; hours in UT first, CST
   after, as on the site.
+- **The two Community Calls** (Ana, 21 December): announced here, apart from
+  the series, because the 7 January letter would come only 3 days before the
+  10 January call. The 7 January letter reminds of 10 January; the 6 February
+  letter of 13 February. Cal.com events 8379517 and 8379518, Dāna, 27 seats.
 
 ## Words to keep
 
