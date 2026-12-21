@@ -61,9 +61,9 @@ as a test to her own address first.
 
 ## Notes for Ana
 
-- **The Pulse of Life is tomorrow** (21 December, 20:30 UT). This note could
-  go before it, with one line added at the top: "Tomorrow: The Pulse of Life,
-  20:30 UT, free · Details →". Or after it, without that line.
+- **Sent after the Pulse of Life** (Ana, 20 December): it goes once the
+  Pulse is held (21 December, ends 22:30 UT), without a line about it. What
+  the Pulse held waits for the 7 January letter.
 - One button only, Details, to the series page: each Circle's Register button
   is there, beside its sky and its verse.
 - Days of the week checked against the series page; hours in UT first, CST
