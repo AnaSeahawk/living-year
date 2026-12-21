@@ -79,7 +79,7 @@ as a test to her own address first.
 - **The two Community Calls** (Ana, 21 December): announced here, apart from
   the series, because the 7 January letter would come only 3 days before the
   10 January call. The 7 January letter reminds of 10 January; the 6 February
-  letter of 13 February. Cal.com events 8379517 and 8379518, Dāna, 27 seats.
+  letter of 13 February. Cal.com events 8379517 and 8379518, Dāna, 36 seats (a third of 108; Ana, 21 December).
 
 ## Words to keep
 
