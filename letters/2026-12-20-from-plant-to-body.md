@@ -75,6 +75,9 @@ as a test to her own address first.
 
 ## Notes for Ana
 
+- **Sent** on 22 December 2026, about 15:20 UT, from Kit to all 19
+  subscribers (broadcast 27790691), after a test Ana read.
+
 - **Two rooms** (22 December): after the Pulse, the Learning Circles moved to
   StreamYard, live and unlisted on YouTube, with Speak (5) and Watch (108)
   seats; the Sharing Circles stay in Meet. Registration paused on 21 December
