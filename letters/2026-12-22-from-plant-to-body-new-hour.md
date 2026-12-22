@@ -14,9 +14,8 @@ to her own address first.
 > **From Plant to Body**
 > *held by three*
 >
-> Fiona Gardner and Megan Macdonald join the series. From the first page on
-> 30 December, every Circle is held by three together, the women of
-> Mother Spirit.
+> Ana Seahawk, Megan Macdonald and Fiona Gardner now hold this series in
+> collaboration.
 >
 > Every Circle, Learning and Sharing, now begins at the same hour:
 > **16:30 UT (10:30 CST)**.
