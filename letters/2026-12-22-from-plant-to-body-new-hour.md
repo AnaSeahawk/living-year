@@ -18,7 +18,7 @@ to her own address first.
 > collaboration.
 >
 > Every Circle, Learning and Sharing, now begins at the same hour:
-> **16:30 UT (10:30 CST)**.
+> **16:30 UT (10:30 CST)**. This replaces the hours in this morning's letter.
 >
 > **I · The Sky as Conductor**
 > A Page at the Turn · Wednesday 30 December
@@ -40,10 +40,9 @@ to her own address first.
 > What Returns · Thursday 4 March
 >
 > With three on the stage, each Interactive Learning Circle keeps three seats
-> to speak in the studio. Seats to watch and write in the chat stay open to
-> any number. The streams now live on the Mother Spirit YouTube channel,
-> unlisted, and stay there afterwards. The Sharing Circles meet in Google
-> Meet, as before.
+> to speak in the studio. There are 108 seats to watch and write in the chat.
+> The streams now live on the Mother Spirit YouTube channel, unlisted, and
+> stay there afterwards. The Sharing Circles meet in Google Meet, as before.
 >
 > Every Circle is Free to Book. The gift comes after, in any amount.
 >
@@ -58,6 +57,9 @@ to her own address first.
 - The Community Calls (10 Jan, 13 Feb, 17:00 UT) are unchanged and left out.
 - Days of the week as on the series page; one hour for all nine, so it is
   named once, not on every line.
+
+- "This morning's letter" holds only if this goes out on 22 December; on
+  another day, name the date instead.
 
 ## Sending
 
