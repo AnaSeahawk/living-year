@@ -49,8 +49,14 @@ as a test to her own address first.
 > **V · What Returns**
 > What Returns · Thursday 4 March · 18:00 UT (12:00 CST)
 >
-> Every Circle is Free to Book, with 27 seats. The gift comes after, in any
-> amount.
+> **Two rooms.** The Interactive Learning Circles are held in StreamYard and
+> streamed live, unlisted, on YouTube: five seats speak in the studio, and
+> any number may book a seat to watch and write in the chat. The stream stays
+> up afterwards, so a Learning Circle missed live can be watched before its
+> Sharing Circle a week later. The Sharing Circles are held in Google Meet,
+> 27 seats, in the circle and not streamed.
+>
+> Every Circle is Free to Book. The gift comes after, in any amount.
 >
 > [Details →] (https://anaseahawk.com/The-Living-Year/from-plant-to-body/)
 >
@@ -68,6 +74,11 @@ as a test to her own address first.
 > Ana
 
 ## Notes for Ana
+
+- **Two rooms** (22 December): after the Pulse, the Learning Circles moved to
+  StreamYard, live and unlisted on YouTube, with Speak (5) and Watch (108)
+  seats; the Sharing Circles stay in Meet. Registration paused on 21 December
+  and reopened on 22 December, before this letter goes.
 
 - **Sent after the Pulse of Life** (Ana, 20 December): it goes once the
   Pulse is held (21 December, ends 22:30 UT), without a line about it. What
