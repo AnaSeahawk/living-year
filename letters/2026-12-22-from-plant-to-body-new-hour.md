@@ -53,6 +53,11 @@ to her own address first.
 
 ## Notes for Ana
 
+- **Sent** on 22 December 2026, 18:56 UT, from Kit to the 19 subscribers who
+  had the morning letter (broadcast 27801911), after a test Ana read. Two
+  people joined that day, after the morning letter: they were left out by a
+  subscription-date filter, and have had neither letter.
+
 - No one had booked when the hour changed, so no booking needed moving.
 - The Community Calls (10 Jan, 13 Feb, 17:00 UT) are unchanged and left out.
 - Days of the week as on the series page; one hour for all nine, so it is
