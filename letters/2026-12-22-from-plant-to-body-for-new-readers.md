@@ -87,6 +87,9 @@ her own address first.
 - The rest is the 20 December letter as she approved it, with only the hour,
   the seats and the channel changed.
 
+- **Sent** on 22 December 2026, 19:15 UT, from Kit to the two who joined that
+  day (broadcast 27802845). A test reached Ana's inbox first.
+
 ## Sending
 
 Duplicate broadcast 27790691 (it holds the emblem and both buttons), change
