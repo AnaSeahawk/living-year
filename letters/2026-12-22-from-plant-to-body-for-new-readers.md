@@ -91,12 +91,17 @@ her own address first.
   day (broadcast 27802845). A test reached Ana's inbox first.
 - **Sent again** on 26 December 2026, 16:40 UT, unchanged, to the one reader
   who joined through Mother Spirit's box on 25 December (broadcast 27859845). A
-  test reached Ana's inbox first. The reader who joined on 24 December came
-  through the Women's Śivāmbu Circle's box, which promises word of its next
-  Circle only: that one waits for Ana's word.
+  test reached Ana's inbox first.
+- **Sent with an opening line** on 26 December 2026, 16:55 UT, on Ana's yes, to
+  the one reader who joined on 24 December through the Women's Śivāmbu Circle's
+  box, which promises word of its next Circle only (broadcast 27860005). The
+  line stands under the emblem: "The next Women's Śivāmbu Circle is still to be
+  announced. Until then, here is a series held by the same three hosts." A test
+  reached Ana's inbox first.
 
 ## Sending
 
-Duplicate broadcast 27859845: the words are already right. The copy keeps the
+Duplicate broadcast 27859845, or 27860005 for someone from the Women's
+Śivāmbu Circle's box: the words are already right. The copy keeps the
 old date filter, so on the Publish step set "Subscription date" after the last
 person who had it, then check the count and who is in it.
