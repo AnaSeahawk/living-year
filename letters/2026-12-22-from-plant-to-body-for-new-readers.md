@@ -89,10 +89,14 @@ her own address first.
 
 - **Sent** on 22 December 2026, 19:15 UT, from Kit to the two who joined that
   day (broadcast 27802845). A test reached Ana's inbox first.
+- **Sent again** on 26 December 2026, 16:40 UT, unchanged, to the one reader
+  who joined through Mother Spirit's box on 25 December (broadcast 27859845). A
+  test reached Ana's inbox first. The reader who joined on 24 December came
+  through the Women's Śivāmbu Circle's box, which promises word of its next
+  Circle only: that one waits for Ana's word.
 
 ## Sending
 
-Duplicate broadcast 27790691 (it holds the emblem and both buttons), change
-the body, and on the Publish step filter by "Subscription date" after
-21 December. Check the count and who is in it: anyone who joins later is
-caught by the same filter.
+Duplicate broadcast 27859845: the words are already right. The copy keeps the
+old date filter, so on the Publish step set "Subscription date" after the last
+person who had it, then check the count and who is in it.
