@@ -3,9 +3,10 @@
 Drafted 27 December 2026. From here on, each reader has what their sign-up box
 promised (Ana, 26 December). This letter goes once, to those who came through
 Mother Spirit's box or the Women's Śivāmbu Circle's, and asks whether the New
-Moon letter is welcome too. Not sent: it waits for Ana.
+Moon letter is welcome too. Ana read it and approved the words on 27 December.
+Ready in Kit, not sent: it waits for Ana's word to go.
 
-## Draft, for Ana to read
+## The letter
 
 **Subject:** The New Moon letter · an invitation
 **Preview line:** One comes at each New Moon, for whoever would like it.
@@ -72,12 +73,16 @@ ordinary email from Ana, because that address is on no list.
 
 ## Sending
 
-1. Before 7 January, so that a yes is in time for that letter.
-2. First, try the guide's box with a test address that is already confirmed in
-   Kit, to see that the guide still arrives for a reader Kit already knows.
-3. In Kit: "Subscribed to → forms → Mother Spirit" and "Women's Śivāmbu
-   Circle", without those already on the guide's list or the older "Ana
-   Seahawk" one, and without the hosts. Read the count and who is in it.
-4. A test to Ana's own address, then out on Ana's yes, and only then.
-5. From then on the New Moon letter goes to the guide's list and the "Ana
-   Seahawk" list, no longer to All Subscribers.
+- **Ready in Kit** as broadcast 27871206, a draft. A test reached Ana's inbox on
+  27 December (in Promotions).
+- **To 15 readers** on that day: "Subscribed to → forms → Mother Spirit, Women's
+  Śivāmbu Circle", with a second group matching *none* of "Ana Seahawk, The Soli
+  Lunar Guide". The hosts were added by hand, with no box, so they are not in it.
+  Read the count again before sending.
+- **The guide does arrive** for a reader Kit already knows: tried on the live page
+  with a confirmed test address, and the email opened Version 4. The page itself
+  only says "Thank you for signing up" to such a reader.
+- Send before 7 January, so that a yes is in time for that letter, and only on
+  Ana's yes. The Sanctuary note goes by itself, on Ana's yes too.
+- From then on the New Moon letter goes to the guide's list and the "Ana
+  Seahawk" list, no longer to All Subscribers.
