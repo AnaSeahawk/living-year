@@ -81,6 +81,7 @@ ordinary email from Ana, because that address is on no list.
 - **The guide does arrive** for a reader Kit already knows: tried on the live page
   with a confirmed test address, and the email opened Version 4. The page itself
   only says "Thank you for signing up" to such a reader.
-- **The Sanctuary note** is not sent. It goes by itself, on Ana's yes.
+- **The Sanctuary note** was sent by itself, from Ana's Gmail, on 27 December 2026,
+  14:40 UT, on Ana's yes.
 - From then on the New Moon letter goes to the guide's list and the "Ana
   Seahawk" list, no longer to All Subscribers.
