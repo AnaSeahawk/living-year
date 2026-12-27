@@ -69,6 +69,11 @@ turning year.
 
 ## Sending
 
+**To whom:** only the guide's list and the "Ana Seahawk" list ("Subscribed to →
+forms"), no longer All Subscribers. The invitation of 27 December asked everyone
+else; whoever said yes is on the guide's list by now. Megan and Fiona came in by
+hand, with no box, so ask Ana whether to add them.
+
 Kit refuses the stored key (`kit.com/v3-api-key`). Send through Ana's Chrome
 (routes in Aether `.claude/skills/browser-work/sites/kit.md`), or with a fresh
 key from Ana. Send only on her yes, as a test to her own address first.

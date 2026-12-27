@@ -4,7 +4,7 @@ Drafted 27 December 2026. From here on, each reader has what their sign-up box
 promised (Ana, 26 December). This letter goes once, to those who came through
 Mother Spirit's box or the Women's Śivāmbu Circle's, and asks whether the New
 Moon letter is welcome too. Ana read it and approved the words on 27 December.
-Ready in Kit, not sent: it waits for Ana's word to go.
+**Sent** that day, 14:34 UT, on Ana's yes, to 15 readers (broadcast 27871206).
 
 ## The letter
 
@@ -73,16 +73,14 @@ ordinary email from Ana, because that address is on no list.
 
 ## Sending
 
-- **Ready in Kit** as broadcast 27871206, a draft. A test reached Ana's inbox on
+- **Sent** on 27 December 2026, 14:34 UT (broadcast 27871206). A test reached Ana's inbox on
   27 December (in Promotions).
 - **To 15 readers** on that day: "Subscribed to → forms → Mother Spirit, Women's
   Śivāmbu Circle", with a second group matching *none* of "Ana Seahawk, The Soli
   Lunar Guide". The hosts were added by hand, with no box, so they are not in it.
-  Read the count again before sending.
 - **The guide does arrive** for a reader Kit already knows: tried on the live page
   with a confirmed test address, and the email opened Version 4. The page itself
   only says "Thank you for signing up" to such a reader.
-- Send before 7 January, so that a yes is in time for that letter, and only on
-  Ana's yes. The Sanctuary note goes by itself, on Ana's yes too.
+- **The Sanctuary note** is not sent. It goes by itself, on Ana's yes.
 - From then on the New Moon letter goes to the guide's list and the "Ana
   Seahawk" list, no longer to All Subscribers.
